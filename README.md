@@ -18,6 +18,7 @@
 | 04   | [Trial and Error: Exploration-Based Trajectory Optimization for LLM Agents](manuscripts/04-eto/README.md) | 探索式轨迹优化、失败轨迹对比、迭代 DPO |      |
 | 05   | [Nash Learning from Human Feedback](manuscripts/05-nlhf/README.md) | 偏好模型、纳什均衡、镜像下降 |      |
 | 06   | [Titans: Learning to Memorize at Test Time](manuscripts/06-titans/README.md) | 神经长期记忆、测试时记忆、混合记忆架构 |      |
+| 07   | [The Imperfective Paradox in Large Language Models](manuscripts/07-imperfective-paradox/README.md) | 形式语义学、目的论偏见、诊断评估 |      |
 
 ## 许可与转载
 
